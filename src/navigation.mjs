@@ -32,6 +32,7 @@ export const sidebar = [
   group('blog-guide','博客指南',false),
   group('building','建站笔记'),
   group('resources','资料导航'),
+  group('photography','摄影笔记'),
   group('notes','其他笔记'),
   group('legacy-guides','旧主题参考')
 ];
