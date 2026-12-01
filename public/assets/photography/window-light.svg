@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 270" role="img" aria-labelledby="title">
+  <title id="title">从上方看窗光、杯子和相机的位置</title>
+  <rect width="660" height="270" rx="16" fill="#f3f0e9"/>
+  <g fill="#242e2a" font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="110" y="42" font-size="22" font-weight="700">顺光</text>
+    <text x="330" y="42" font-size="22" font-weight="700">侧光</text>
+    <text x="550" y="42" font-size="22" font-weight="700">偏逆光</text>
+    <text x="330" y="247" font-size="17">蓝线是窗，圆形是杯子，深色方块是相机</text>
+  </g>
+  <g fill="#fffcf6" stroke="#a7aaa1" stroke-width="2">
+    <rect x="16" y="61" width="188" height="156" rx="8"/>
+    <rect x="236" y="61" width="188" height="156" rx="8"/>
+    <rect x="456" y="61" width="188" height="156" rx="8"/>
+  </g>
+  <g stroke="#46809a" stroke-width="7" stroke-linecap="round">
+    <path d="M64 194h30 M252 111v47 M472 79h47"/>
+  </g>
+  <g stroke="#46809a" stroke-width="2.5" fill="none">
+    <path d="m87 184 14-24m-9 3 9-3 2 9 M266 134h36m-7-6 7 6-7 6 m188-51 47 33m-4-9 4 9-10 1"/>
+  </g>
+  <g fill="#b79668" stroke="#785b36" stroke-width="2">
+    <circle cx="110" cy="134" r="18"/>
+    <circle cx="330" cy="134" r="18"/>
+    <circle cx="550" cy="134" r="18"/>
+  </g>
+  <g fill="#395e50">
+    <path d="M100 186h20v14h-20z M105 181h10v5h-10z"/>
+    <path d="M320 186h20v14h-20z M325 181h10v5h-10z"/>
+    <path d="M540 186h20v14h-20z M545 181h10v5h-10z"/>
+  </g>
+</svg>

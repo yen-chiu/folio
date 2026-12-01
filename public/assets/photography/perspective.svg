@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 506" role="img" aria-labelledby="title">
+  <title id="title">透视对照：原地变焦和移动机位</title>
+  <rect width="660" height="506" rx="16" fill="#f3f0e9"/>
+  <g fill="#242e2a" font-family="system-ui, sans-serif">
+    <text x="28" y="37" font-size="22" font-weight="700">原地变焦</text>
+    <text x="28" y="268" font-size="22" font-weight="700">移动机位，主体一样大</text>
+    <g font-size="18" text-anchor="middle">
+      <text x="168" y="211">原地 · 广角</text>
+      <text x="492" y="211">原地 · 长焦</text>
+      <text x="168" y="458">近处 · 广角</text>
+      <text x="492" y="458">退远 · 长焦</text>
+      <text x="330" y="487">背景相对主体变大</text>
+    </g>
+  </g>
+  <g fill="#fffcf6" stroke="#a7aaa1" stroke-width="2">
+    <rect x="28" y="56" width="280" height="130" rx="8"/>
+    <rect x="352" y="56" width="280" height="130" rx="8"/>
+    <rect x="28" y="288" width="280" height="145" rx="8"/>
+    <rect x="352" y="288" width="280" height="145" rx="8"/>
+  </g>
+  <g fill="#a5b4aa">
+    <rect x="180" y="92" width="46" height="46" rx="3"/>
+    <rect x="512" y="78" width="78" height="78" rx="5"/>
+    <rect x="186" y="334" width="46" height="46" rx="3"/>
+    <rect x="498" y="306" width="96" height="96" rx="5"/>
+  </g>
+  <g fill="#395e50">
+    <circle cx="153" cy="131" r="20"/>
+    <circle cx="466" cy="144" r="34"/>
+    <circle cx="143" cy="383" r="29"/>
+    <circle cx="467" cy="383" r="29"/>
+  </g>
+  <rect x="86" y="79" width="165" height="76" rx="4" fill="none" stroke="#6b5845" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M28 231H632" stroke="#c4c3b8"/>
+</svg>
